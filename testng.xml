@@ -1,0 +1,7 @@
+<suite name="MyTestSuite">
+  <test name="MyTests">
+    <classes>
+      <class name="com.sample.selenium.MyFirstTest" />
+    </classes>
+  </test>
+</suite>

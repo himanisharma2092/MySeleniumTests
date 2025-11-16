@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [MyTestSuite]" verbose="0">
+  <test thread-count="5" name="MyTests(failed)" verbose="0">
+    <classes>
+      <class name="com.sample.selenium.MyFirstTest">
+        <methods>
+          <include name="testAddtoCart"/>
+          <include name="setup"/>
+          <include name="quit"/>
+        </methods>
+      </class> <!-- com.sample.selenium.MyFirstTest -->
+    </classes>
+  </test> <!-- MyTests(failed) -->
+</suite> <!-- Failed suite [MyTestSuite] -->
